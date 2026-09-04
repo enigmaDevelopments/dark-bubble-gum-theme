@@ -2,10 +2,10 @@
   "name": "dark-bubble-gum",
   "displayName": "dark-bubble-gum-theme",
   "description": "Dark background with bright pinks, blues purples and other pastels for cotrast",
-  "version": "0.0.1",
+  "version": "0.0.3",
   "publisher": "enigmaDevelopments",
   "engines": {
-    "vscode": "^1.136.0"
+    "vscode": "^1.30.0"
   },
   "categories": [
     "Themes"
