@@ -1,1 +1,1 @@
-![](example.png)
+![](./example-vs-code.png)
