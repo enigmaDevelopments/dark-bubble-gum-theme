@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
+  <Metadata>
+    <Identity Id="dark_bubble_gum_color_theme.92e0dbbc-8dfe-4d8c-9df1-169e8bad4ac0" Version="0.1" Language="en-US" Publisher="enigmaDevelopments" />
+    <DisplayName>dark-bubble-gum-color-theme</DisplayName>
+    <Description>Dark background with bright pinks, blues purples and other pastels for cotrast</Description>
+    <Tags>pink,blue,high contrast,dark,bright,black</Tags>
+    <MoreInfo>https://github.com/enigmaDevelopments/dark-bubble-gum-theme</MoreInfo>
+  </Metadata>
+  <Installation>
+    <InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[17.0, )">
+      <ProductArchitecture>amd64</ProductArchitecture>
+    </InstallationTarget>
+  </Installation>
+  <Dependencies>
+    <Dependency Id="Microsoft.Framework.NDP" DisplayName="Microsoft .NET Framework" Version="[4.5,)" d:Source="Manual" />
+  </Dependencies>
+  <Prerequisites>
+    <Prerequisite Id="Microsoft.VisualStudio.Component.CoreEditor" DisplayName="Visual Studio core editor" Version="[17.0, )" />
+  </Prerequisites>
+</PackageManifest>
