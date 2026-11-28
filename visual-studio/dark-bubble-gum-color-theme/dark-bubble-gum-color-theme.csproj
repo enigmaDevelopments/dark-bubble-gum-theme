@@ -11,10 +11,18 @@
 
   <ItemGroup>
     <None Remove="dark-bubble-gum-color-theme.pkgdef" />
+    <None Remove="LICENSE" />
+    <None Remove="logo.png" />
+    <None Remove="README.md" />
   </ItemGroup>
 
   <ItemGroup>
     <Content Include="dark-bubble-gum-color-theme.pkgdef" />
+    <Content Include="LICENSE" />
+    <Content Include="logo.png" />
+    <Content Include="README.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 
   <ItemGroup>
