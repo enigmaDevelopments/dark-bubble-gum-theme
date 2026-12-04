@@ -1,0 +1,24 @@
+{
+    "AllowOnlyFirst": false,
+    "Brightness": 100,
+    "CustomSettings": {
+        "colors": [
+            7557631,
+            16760601,
+            7557631,
+            16760601,
+            7557631
+        ],
+        "direction": 3,
+        "height": 100,
+        "spread": 100,
+        "width": 45
+    },
+    "EffectClassName": "CustomGradientWave",
+    "FPS": 60,
+    "RandomColors": false,
+    "Slider2Val": 1,
+    "Speed": 40,
+    "Temperature": 0,
+    "Tint": 0
+}

@@ -1,0 +1,1 @@
+This is a verson of the theme using a few gradents for open rgb.
